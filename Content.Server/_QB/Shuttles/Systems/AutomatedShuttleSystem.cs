@@ -1,4 +1,3 @@
-using System.Runtime.CompilerServices;
 using Content.Server.Shuttles.Components;
 using Content.Shared._QB.Shuttles.Components;
 using Content.Shared._QB.Shuttles.Systems;
