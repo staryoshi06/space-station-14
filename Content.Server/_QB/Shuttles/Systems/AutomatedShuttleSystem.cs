@@ -6,7 +6,7 @@ namespace Content.Server._QB.Shuttles.Systems;
 
 public sealed partial class AutomatedShuttleSystem : SharedAutomatedShuttleSystem
 {
-    [Dependency] public readonly ISawmill _logging = default!;
+    [Dependency] private readonly ISawmill _logging = default!;
 
     public override void Initialize()
     {
