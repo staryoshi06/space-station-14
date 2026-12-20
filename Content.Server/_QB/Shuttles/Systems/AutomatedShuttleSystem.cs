@@ -6,13 +6,6 @@ namespace Content.Server._QB.Shuttles.Systems;
 
 public sealed partial class AutomatedShuttleSystem : SharedAutomatedShuttleSystem
 {
-    [Dependency] private readonly ISawmill _logging = default!;
-
-    public override void Initialize()
-    {
-        base.Initialize();
-
-    }
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
